@@ -1,0 +1,893 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑girl舞姿_黑girl街舞教学示范_黑girl团体舞台表演</title>
+<meta name="description" content="黑girl舞姿官方站，专注黑girl街舞教学示范、舞台表演解析与团体风采，提供舞姿拆解、训练方法与演出资讯，欢迎联系合作。">
+<meta name="keywords" content="黑girl舞姿,黑girl街舞教学示范,黑girl团体舞台表演">
+<link rel="canonical" href="https://www.heigirlwuzi.example/">
+<meta property="og:title" content="黑girl舞姿_黑girl街舞教学示范_黑girl团体舞台表演">
+<meta property="og:description" content="黑girl舞姿官方站，专注黑girl街舞教学示范、舞台表演解析与团体风采，提供舞姿拆解、训练方法与演出资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f1b4d;
+  --brand-2:#6a3fb5;
+  --accent:#e94f9a;
+  --accent-2:#ffc94d;
+  --ink:#15121e;
+  --ink-2:#3a3450;
+  --muted:#6f6a84;
+  --bg:#f6f4fb;
+  --bg-2:#ffffff;
+  --line:#e3def0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(47,27,77,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,244,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 0 0 4px rgba(233,79,154,.15)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:#ece7f8;text-decoration:none;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .6rem;cursor:pointer;color:var(--brand);
+  font-size:1.1rem;line-height:1;
+}
+@media (max-width:860px){
+  .burger{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--bg-2);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.5rem 1rem .9rem;margin-left:0;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(31,17,54,.94),rgba(106,63,181,.82) 55%,rgba(233,79,154,.75)),
+    url("https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;
+  align-items:center;padding:4.5rem 0 4rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{font-size:1.05rem;color:#e9e3f7;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;
+  border:2px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#ff8a5c);color:#fff;box-shadow:0 8px 22px rgba(233,79,154,.4)}
+.btn-primary:hover,.btn-primary:focus{transform:translateY(-2px);text-decoration:none;color:#fff;box-shadow:0 12px 28px rgba(233,79,154,.55)}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card p{margin:.9rem 0 0;font-size:.9rem;color:#efe9fb}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem .6rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--accent-2)}
+.stat span{font-size:.8rem;color:#dfd8f2}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 2.6rem;gap:1.75rem}
+}
+
+/* ---------- sections ---------- */
+section{padding:3.6rem 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:0 0 .6rem;color:var(--brand);line-height:1.3}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand)}
+.sec-head p{margin:0;color:var(--muted)}
+.alt{background:var(--bg-2)}
+
+/* filter / tags */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto;width:min(100%,320px)}
+.search-box input{
+  flex:1;min-width:0;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(106,63,181,.18)}
+.btn-sm{padding:.5rem 1rem;font-size:.88rem;border-radius:999px;border:none;cursor:pointer;font-weight:700}
+@media (max-width:700px){.search-box{margin-left:0;width:100%}}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:660px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5c9ee}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(21,18,30,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.card-meta{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);flex-wrap:wrap;
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f4f1fb;border:1px solid var(--line);
+  border-radius:999px;padding:.26rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;font-weight:600;
+}
+.icon-btn:hover{background:#eae3f8;border-color:#cfc1ec;color:var(--brand)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--accent-2);border-color:#f0b422;color:#3a2a00}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* banner quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 70%,#8f4bd6);
+  color:#fff;border-radius:var(--radius);padding:2.2rem;display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center;
+}
+.quote-band blockquote{margin:0;font-size:1.15rem;line-height:1.7;flex:1 1 320px}
+.quote-band cite{display:block;margin-top:.6rem;font-style:normal;color:var(--accent-2);font-weight:700}
+.quote-band .btn-ghost{flex:0 0 auto}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:700px){.steps{grid-template-columns:1fr}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem 1.2rem 3.4rem;position:relative;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.step:hover{border-color:#d5c9ee;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.05rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f6f2fd}
+.faq-q .plus{flex:0 0 auto;transition:transform .22s ease;color:var(--accent);font-size:1.2rem;line-height:1}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* article list */
+.notes{display:grid;gap:1.2rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:660px){.notes{grid-template-columns:1fr}}
+.note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease}
+.note:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.note time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.note h3{margin:.35rem 0 .5rem;font-size:1.05rem}
+.note p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* CTA / contact */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:stretch}
+@media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+.form-panel,.info-panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.88rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;color:var(--ink);background:#fdfcff;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(106,63,181,.16);
+}
+.form-note{font-size:.8rem;color:var(--muted);margin:.2rem 0 1rem}
+.toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;transition:transform .35s cubic-bezier(.2,.9,.3,1.2);
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.info-list li{display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.info-list b{color:var(--brand)}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.pill{background:#f2eefc;color:var(--brand-2);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:600}
+
+/* footer */
+.site-footer{background:#1c1330;color:#cfc7e4;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.9rem;line-height:1.8;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfc7e4;font-size:.9rem}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent-2)}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.13);
+  font-size:.82rem;color:#9b92b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:100}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"黑girl舞姿",
+  "alternateName":"黑Girl Dance Studio",
+  "url":"https://www.heigirlwuzi.example/",
+  "logo":"https://www.heigirlwuzi.example/logo.png",
+  "description":"黑girl舞姿官方站，专注黑girl街舞教学示范、舞台表演解析与团体风采，提供舞姿拆解、训练方法与演出资讯。",
+  "foundingDate":"2019-05-18",
+  "areaServed":"中国大陆",
+  "sameAs":["https://www.heigirlwuzi.example/"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"合作咨询",
+    "email":"hello@heigirlwuzi.example",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑girl舞姿",
+  "url":"https://www.heigirlwuzi.example/",
+  "inLanguage":"zh-CN"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑girl舞姿 首页"><span class="dot" aria-hidden="true"></span>黑girl舞姿</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="primaryNav">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#works">舞姿作品</a></li>
+        <li><a href="#method">教学示范</a></li>
+        <li><a href="#news">舞姿资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">黑girl舞姿 · 让力量与律动<em>同时被看见</em></h1>
+        <p class="hero-lead">从街头到舞台，黑girl舞姿把充满张力的街舞语言整理成可被学习的舞姿体系：完整的动作拆解、清晰的节拍提示、可复用的组合逻辑，帮助每一位舞者找到属于自己的表达方式。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看舞姿作品</a>
+          <a class="btn btn-ghost" href="#method">学习示范要点</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><strong>126</strong><span>编创舞姿组合</span></div>
+          <div class="stat"><strong>38</strong><span>线下训练基地</span></div>
+          <div class="stat"><strong>9.6</strong><span>学员满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=70" alt="黑girl舞姿团体在聚光灯下完成街舞舞台表演定格" loading="lazy" width="900" height="675">
+        <p>2026 冬季公演《暗涌》现场：黑girl舞姿团体用七段连接动作完成整场叙事。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Story</span>
+        <h2 id="aboutTitle">关于黑girl舞姿：一支把舞姿当作语言的团体</h2>
+        <p>黑girl舞姿成立于2019年，最初只是一间不足六十平米的练习室，如今已发展成包含编创、教学、舞台与影像内容的完整体系。我们相信，真正被记住的从来不是某一个高难度动作，而是舞者在动作之间留下的情绪与节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84be?auto=format&fit=crop&w=800&q=70" alt="黑girl舞姿编舞师在排练厅内为队员讲解动作发力点" loading="lazy" width="800" height="500">
+            <span class="badge">编创</span>
+          </div>
+          <div class="card-body">
+            <h3>编创：先有情绪，再有力学</h3>
+            <p>每一支黑girl舞姿作品都从一段生活切片开始。我们先用文字写下情绪走向，再把它转译成节拍、重心与延展方向，最后才决定使用哪些技巧。这样的顺序让舞姿有来处，也让观众在第一次观看时就能被带到同一个频率上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=800&q=70" alt="黑girl街舞教学示范课堂中导师示范律动与手部路线" loading="lazy" width="800" height="500">
+            <span class="badge">教学</span>
+          </div>
+          <div class="card-body">
+            <h3>教学：把复杂动作拆到能听懂</h3>
+            <p>黑girl街舞教学示范采用“慢速拆解—节拍对齐—完整串联—自由替换”四步法。新手常卡在动作衔接处，我们会在每个八拍之间标注重心转移点，让学员先理解身体往哪里去，再练习手脚的准确度，训练效率明显提升。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="黑girl团体舞台表演的群舞造型与灯光效果" loading="lazy" width="800" height="500">
+            <span class="badge">舞台</span>
+          </div>
+          <div class="card-body">
+            <h3>舞台：为镜头与观众同时设计</h3>
+            <p>黑girl团体舞台表演讲究层次：前排负责视觉冲击，中排负责节奏填充，后排负责空间纵深。我们会在排练时同时安排正面机位与侧向机位，确保每个定格在最可能被拍到的角度都成立，避免出现“现场好看、视频失真”的落差。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Signature Works</span>
+        <h2 id="worksTitle">舞姿作品库：可筛选、可收藏的舞姿档案</h2>
+        <p>使用标签筛选或关键词搜索，快速找到你想要学习的黑girl舞姿片段。点击心形按钮为作品点赞，点击星标按钮将其收藏到你的练习清单。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="tag active" data-filter="all">全部</button>
+        <button class="tag" data-filter="hiphop">Hiphop 律动</button>
+        <button class="tag" data-filter="jazz">Jazz 线条</button>
+        <button class="tag" data-filter="waacking">Waacking 手臂</button>
+        <button class="tag" data-filter="group">团体舞台</button>
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索舞姿作品">
+          <input type="search" id="searchInput" placeholder="搜索舞姿名称或标签…" aria-label="搜索舞姿名称或标签">
+          <button class="btn-sm btn-primary" type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tag="hiphop" data-key="暗涌 hiphop 律动 群舞 重心 低音">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1526218626217-dc65a29bb444?auto=format&fit=crop&w=800&q=70" alt="黑girl舞姿作品《暗涌》的Hiphop律动群舞定格画面" loading="lazy" width="800" height="500">
+            <span class="badge">Hiphop</span>
+          </div>
+          <div class="card-body">
+            <h3>《暗涌》· 低音律动</h3>
+            <p>以胸腔下沉配合膝盖弹性为核心，十六个八拍循环递进，适合练习重心稳定与身体分层控制。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《暗涌》点赞"><span>♥</span> <span class="num">218</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《暗涌》">☆ 收藏</button>
+              <span>更新于 2026-11</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="jazz" data-key="折光 jazz 线条 延展 定格 转体">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="黑girl舞姿作品《折光》的Jazz线条延展动作示范" loading="lazy" width="800" height="500">
+            <span class="badge">Jazz</span>
+          </div>
+          <div class="card-body">
+            <h3>《折光》· 线条延展</h3>
+            <p>强调指尖到肩胛的连续延展，配合四分之三拍的重音停顿，训练身体的干净收放与镜头感。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《折光》点赞"><span>♥</span> <span class="num">176</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《折光》">☆ 收藏</button>
+              <span>更新于 2026-10</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="waacking" data-key="旋臂 waacking 手臂 甩手 节奏 旋转">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518602164578-cd0074062767?auto=format&fit=crop&w=800&q=70" alt="黑girl舞姿作品《旋臂》的Waacking手臂甩动技巧瞬间" loading="lazy" width="800" height="500">
+            <span class="badge">Waacking</span>
+          </div>
+          <div class="card-body">
+            <h3>《旋臂》· 手臂控制</h3>
+            <p>从肩到腕的逐段发力训练，配合头部方向变化制造视觉错位，是提升上肢表现的实用组合。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《旋臂》点赞"><span>♥</span> <span class="num">143</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《旋臂》">☆ 收藏</button>
+              <span>更新于 2026-09</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="group" data-key="合鸣 团体 舞台 层次 队形 齐舞">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1533681904393-9ab6eee7e408?auto=format&fit=crop&w=800&q=70" alt="黑girl团体舞台表演作品《合鸣》的三人错位队形" loading="lazy" width="800" height="500">
+            <span class="badge">团体</span>
+          </div>
+          <div class="card-body">
+            <h3>《合鸣》· 错位队形</h3>
+            <p>三人错位与五人合围交替出现，利用前后层次制造呼吸感，特别适合中小型舞台演出使用。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《合鸣》点赞"><span>♥</span> <span class="num">264</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《合鸣》">☆ 收藏</button>
+              <span>更新于 2026-11</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="hiphop" data-key="碎步 hiphop 脚步 移动 根基 变速">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=70" alt="黑girl舞姿作品《碎步》中的Hiphop碎步移动练习" loading="lazy" width="800" height="500">
+            <span class="badge">Hiphop</span>
+          </div>
+          <div class="card-body">
+            <h3>《碎步》· 移动根基</h3>
+            <p>把常用移动拆成四段变速练习，帮助学员在走位中保持上身松弛，避免常见耸肩问题。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《碎步》点赞"><span>♥</span> <span class="num">132</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《碎步》">☆ 收藏</button>
+              <span>更新于 2026-08</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="group" data-key="终场 团体 舞台 谢幕 齐舞 收束">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1521337581100-8ca9a73a5f79?auto=format&fit=crop&w=800&q=70" alt="黑girl团体舞台表演谢幕段落的整体齐舞收束" loading="lazy" width="800" height="500">
+            <span class="badge">团体</span>
+          </div>
+          <div class="card-body">
+            <h3>《终场》· 齐舞收束</h3>
+            <p>用两段共八个定格收尾，强调呼吸同步与视线统一，是演出收尾时最稳妥的舞姿方案之一。</p>
+            <div class="card-meta">
+              <button class="icon-btn like" aria-label="为作品《终场》点赞"><span>♥</span> <span class="num">197</span></button>
+              <button class="icon-btn save" aria-label="收藏作品《终场》">☆ 收藏</button>
+              <span>更新于 2026-12</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--muted);margin-top:1.5rem">没有找到匹配的舞姿作品，换个关键词或清除筛选试试。</p>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Learning Method</span>
+        <h2 id="methodTitle">教学示范：黑girl街舞教学示范的四步节奏法</h2>
+        <p>很多人学舞姿时会陷入“记得住动作、跟不上一拍”的困境。黑girl街舞教学示范把学习过程固定为四个阶段，按顺序推进，通常能在两到三周内稳定完成一段完整组合。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>第一步：只看节拍，不记动作</h3>
+          <p>先用原速音乐听完整段，标出重音、停顿与情绪转折点，不急于跟做。把节拍听清楚，后面的动作才有落点。</p>
+        </div>
+        <div class="step">
+          <h3>第二步：慢速拆解重心</h3>
+          <p>以半速练习，专注每次重心移动的方向和高度。这一步不追求好看，只追求身体在该到的时候到了该去的位置。</p>
+        </div>
+        <div class="step">
+          <h3>第三步：逐八拍串联</h3>
+          <p>每两个八拍连一次，连顺后再加下一组。串联时允许动作幅度缩小，但节拍不能丢，节奏感比幅度更值得优先守住。</p>
+        </div>
+        <div class="step">
+          <h3>第四步：自由替换与表达</h3>
+          <p>在固定框架内替换一到两个动作，加入自己的表情和视线方向。黑girl舞姿强调，学会之后的“改”，才是舞姿真正属于你的开始。</p>
+        </div>
+      </div>
+
+      <div class="quote-band" style="margin-top:2rem">
+        <blockquote>
+          “舞姿的高度不取决于腿抬多高，而取决于你有没有在那一秒真的相信自己的身体。”
+          <cite>—— 黑girl舞姿 编创小组</cite>
+        </blockquote>
+        <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">舞姿资讯：近期动态与训练笔记</h2>
+        <p>来自黑girl舞姿团体的演出记录、训练心得与学员观察，持续更新，帮助你在练习之外也保持对舞台的敏感度。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>冬季公演《暗涌》完成七城巡演</h3>
+          <p>本轮巡演共呈现七段黑girl舞姿组合，其中《合鸣》的错位队形在多个中小剧场都获得很好的反应。巡演期间我们同步记录了每场的灯光落点，后续将整理为舞台参考资料。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>学员观察：为什么卡在衔接处</h3>
+          <p>近两个月的课堂记录显示，超过六成的卡顿出现在八拍交界。原因多数并非记不住动作，而是重心没有提前半拍启动。针对这一点，我们把示范节奏调整为先讲重心再讲手脚。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>新基地开放：镜面墙与侧机位</h3>
+          <p>新训练基地增加了整面可选角度的镜面墙与常设侧向机位，方便学员在练习时随时检查身体朝向。对于重视镜头表现的黑girl团体舞台表演，这样的环境能显著减少排练后的返工。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-10-22">2026-10-22</time>
+          <h3>手臂专题：从肩到腕的逐段控制</h3>
+          <p>Waacking 专题课持续六周，重点不在速度而在清晰度。我们把手臂动作拆成三段，每段单独练到稳定后再合并，学员上肢的干净程度提升明显，也更容易配合头部方向变化。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-10-09">2026-10-09</time>
+          <h3>影像合作：首支舞姿短片上线</h3>
+          <p>与影像团队合作的短片以慢动作记录八段舞姿，重点呈现重音刹那的肌肉控制。短片同时保留了原速段落，方便观众对照感受节奏与形体的关系。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-09-27">2026-09-27</time>
+          <h3>编创工作坊：从文字到舞姿的转译</h3>
+          <p>工作坊要求每位参与者先写一段不超过八十字的场景，再把它转成四个八拍。最终提交的作品风格差异很大，但都有清晰的情绪起点，这正是黑girl舞姿编创方法想传达的核心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于黑girl舞姿课程、教学示范与演出合作的常见疑问，先看这里能否解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础可以学习黑girl舞姿的课程吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。入门阶段我们会从节拍感知和基础重心练习开始，不要求任何舞蹈基础。前四次课的目标是让你能完整跟随一支简单组合，而不是立刻完成高难度技巧。经验显示，零基础学员通常在三到四周后能稳定掌握一段四拍循环的基本舞姿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每节课会练习哪些舞姿内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规课程分为热身律动、当日主题拆解、串联练习与录像回看四个环节。主题按周轮换，涵盖Hiphop律动、Jazz线条与Waacking手臂控制，学员可在课程表中选择偏好的方向，也可以交叉练习以提升身体协调性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑girl街舞教学示范的视频可以按节拍慢放吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。示范视频同时提供原速、半速与分段循环三种版本，并在画面角落标注当前八拍计数，方便你逐段跟练。建议先按慢速把重心走顺，再回到原速确认节拍是否对齐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以邀请黑girl舞姿团体参加演出或活动吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们有针对企业活动、校园舞台与商业快闪的不同队形方案，人数可在三人到十二人之间调整。请在页面下方的合作表单中填写活动时间、场地条件与预计时长，我们会在两个工作日内回复可行方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">练习舞姿时总是衔接不上怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这通常不是记忆力的问题，而是重心启动的时机偏晚。建议把衔接处的上一拍单独拎出来反复练习，让身体在拍子到来之前就完成转移。多数情况下，把八个交界点各练二十遍，卡顿会明显改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2 id="contactTitle">联系合作与课程咨询</h2>
+        <p>无论你想加入黑girl舞姿的训练体系，还是希望邀请团体参与演出，都可以通过以下方式与我们取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="form-panel">
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cname">称呼</label>
+              <input id="cname" name="name" type="text" placeholder="请输入你的称呼" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="cphone">联系方式</label>
+              <input id="cphone" name="phone" type="text" placeholder="手机号或邮箱" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="ctype">咨询类型</label>
+              <select id="ctype" name="type">
+                <option>课程报名</option>
+                <option>演出合作</option>
+                <option>舞蹈教学示范授权</option>
+                <option>其他</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cmsg">补充说明</label>
+              <textarea id="cmsg" name="message" rows="4" placeholder="简单描述你的需求，例如时间、人数或想学习的舞姿方向"></textarea>
+            </div>
+            <p class="form-note">我们会在两个工作日内回复，提交即表示同意仅为本次咨询使用上述信息。</p>
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+          </form>
+        </div>
+        <div class="info-panel">
+          <h3>训练与演出信息</h3>
+          <ul class="info-list">
+            <li>📍 <span><b>训练基地：</b>多处训练点，具体地址与课程时间以预约确认为准</span></li>
+            <li>🕒 <span><b>开放时间：</b>周一至周日 10:00–22:00，周末加开团体课程</span></li>
+            <li>📮 <span><b>合作邮箱：</b>hello@heigirlwuzi.example</span></li>
+            <li>🎬 <span><b>演出预约：</b>请提前至少三周沟通，以便安排队形与排练</span></li>
+          </ul>
+          <div class="pill-row">
+            <span class="pill">Hiphop 律动</span>
+            <span class="pill">Jazz 线条</span>
+            <span class="pill">Waacking 手臂</span>
+            <span class="pill">团体舞台</span>
+            <span class="pill">编创工作坊</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑girl舞姿</h4>
+        <p>以力量与律动为核心的街舞舞姿品牌，专注黑girl街舞教学示范、舞姿编创与黑girl团体舞台表演，为舞者提供清晰可循的成长路径。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">舞姿作品</a></li>
+          <li><a href="#method">教学示范</a></li>
+          <li><a href="#news">舞姿资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>舞姿方向</h4>
+        <ul>
+          <li><a href="#works">Hiphop 律动</a></li>
+          <li><a href="#works">Jazz 线条</a></li>
+          <li><a href="#works">Waacking 手臂</a></li>
+          <li><a href="#works">团体舞台</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">课程咨询</a></li>
+          <li><a href="#contact">演出合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑girl舞姿 · 保留所有权利</span>
+      <span>关键词：黑girl舞姿 · 黑girl街舞教学示范 · 黑girl团体舞台表演</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('primaryNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tags=document.querySelectorAll('.tag');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk = currentFilter==='all' || card.getAttribute('data-tag')===currentFilter;
+      var key=(card.getAttribute('data-key')||'')+' '+(card.querySelector('h3')?card.querySelector('h3').textContent:'');
+      var qOk = !currentQuery || key.toLowerCase().indexOf(currentQuery)>-1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      currentFilter=t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchForm=document.getElementById('searchForm');
+  var searchInput=document.getElementById('searchInput');
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+    showToast(currentQuery?('已筛选包含“'+searchInput.value.trim()+'”的舞姿作品'):'已显示全部舞姿作品');
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()==='' ){ currentQuery=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var n=parseInt(numEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent=n+1;
+        showToast('已为这支黑girl舞姿点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved?'已加入你的舞姿练习清单':'已从练习清单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight = open ? (a.scrollHeight+'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制，欢迎分享给舞伴');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('本页链接已复制，欢迎分享给舞伴');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 咨询表单 */
+  var form=document.getElementById('contactForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var phone=document.getElementById('cphone').value.trim();
+    if(!name||!phone){
+      showToast('请填写称呼与联系方式后再提交');
+      return;
+    }
+    showToast('咨询已提交，我们会尽快与你联系');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
